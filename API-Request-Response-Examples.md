@@ -35,7 +35,7 @@ Wrapper for multiple `get_block` method calls, default limited to 20 blocks at a
 **Request**
 
 ```
-curl https://eos.greymass.com/v1/chain/get_blocks -d '{"accounts": [1,2,3,4]}'
+curl https://eos.greymass.com/v1/chain/get_blocks -d '{"blocks": [1,2,3,4]}'
 ```
 
 **Response**
