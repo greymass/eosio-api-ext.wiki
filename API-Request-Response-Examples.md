@@ -1,6 +1,7 @@
 # API Request/Response Examples
 
 - [/v1/chain/get_accounts](#get_accounts)
+- [/v1/chain/get_blocks](#get_blocks)
 - [/v1/chain/get_currency_balances](#get_currency_balances)
 - [/v1/api/get_available_endpoints](#get_available_endpoints)
 
