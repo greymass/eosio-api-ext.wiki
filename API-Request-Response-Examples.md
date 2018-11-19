@@ -27,6 +27,27 @@ curl https://eos.greymass.com/v1/chain/get_accounts -d '{"accounts": ["developje
 ]
 ```
 
+### get_blocks
+
+Wrapper for multiple `get_block` method calls, default limited to 20 blocks at a time.
+
+**Request**
+
+```
+curl https://eos.greymass.com/v1/chain/get_blocks -d '{"accounts": [1,2,3,4]}'
+```
+
+**Response**
+
+```
+[
+  {"timestamp": "2018-06-08T08:08:08.500", "producer": "", "confirmed": 1, "previous": "0000000000000000000000000000000000000000000000000000000000000000", "transaction_mroot": "0000000000000000000000000000000000000000000000000000000000000000", "action_mroot": "aca376f206b8fc25a6ed44dbdc66547c36c6c33e3a119ffbeaef943642f0e906", "schedule_version": 0, "new_producers": null, "header_extensions": [], "producer_signature": "SIG_K1_111111111111111111111111111111111111111111111111111111111111111116uk5ne", "transactions": [], "block_extensions": [], "id": "00000001405147477ab2f5f51cda427b638191c66d2c59aa392d5c2c98076cb0", "block_num": 1, "ref_block_prefix": 4126519930}, 
+  {"timestamp": "2018-06-09T11:56:30.000", "producer": "eosio", "confirmed": 0, "previous": "00000001405147477ab2f5f51cda427b638191c66d2c59aa392d5c2c98076cb0", "transaction_mroot": "0000000000000000000000000000000000000000000000000000000000000000", "action_mroot": "e0244db4c02d68ae64dec160310e247bb04e5cb599afb7c14710fbf3f4576c0e", "schedule_version": 0, "new_producers": null, "header_extensions": [], "producer_signature": "SIG_K1_KhKRMeFHa59AzBaqNvq89Mye9uTNsRsY4koYZk4GBxb4UfSEakj4LwxxP5xQVK4q9N32JFhMpjnHa8pgTKNLwP1vXpU6eg", "transactions": [], "block_extensions": [], "id": "0000000267f3e2284b482f3afc2e724be1d6cbc1804532ec62d4e7af47c30693", "block_num": 2, "ref_block_prefix": 976177227}, 
+  {"timestamp": "2018-06-09T11:56:30.500", "producer": "eosio", "confirmed": 0, "previous": "0000000267f3e2284b482f3afc2e724be1d6cbc1804532ec62d4e7af47c30693", "transaction_mroot": "0000000000000000000000000000000000000000000000000000000000000000", "action_mroot": "1fb815fab36fcb7abda71a209c804db4d7d5c20c164035344f7efecb608d6b53", "schedule_version": 0, "new_producers": null, "header_extensions": [], "producer_signature": "SIG_K1_JvfMecYTVzaXZVWHGbrdBf3Sb19WJuyhM5vUzzt974dJHoZdPuip1Mm45WYMxx7RMjkSrBNz5tj2Ao9d4Bzp7z5tdaZvDt", "transactions": [], "block_extensions": [], "id": "00000003d93442ea55d07be4d515700e2b9737c1f485e8a13ebb3550c1a8bb44", "block_num": 3, "ref_block_prefix": 3833319509}, 
+  {"timestamp": "2018-06-09T11:56:31.000", "producer": "eosio", "confirmed": 0, "previous": "00000003d93442ea55d07be4d515700e2b9737c1f485e8a13ebb3550c1a8bb44", "transaction_mroot": "0000000000000000000000000000000000000000000000000000000000000000", "action_mroot": "764d1a85194a5abc6f263ba484028f2d1a2c36c9e2caa68acee68a6081302d76", "schedule_version": 0, "new_producers": null, "header_extensions": [], "producer_signature": "SIG_K1_KYiF3AsSdbuiMuGAiguioH2miPVLro1XaZeWbhGm5zzKBujVUNFsQUJZTnTZGRcKT93B6oy58F6HSiNiga2ebrHjT11BhX", "transactions": [], "block_extensions": [], "id": "00000004faa09f2b6f59515121772032f080c12120d7e4b42c3b9569fb2a9a58", "block_num": 4, "ref_block_prefix": 1364285807}
+]
+```
+
 ### get_currency_balances
 
 Retrieves a set of token  balances for an account, based on the tokens contained within the `customtokens` smart contract.
